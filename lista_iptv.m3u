@@ -1,115 +1,47 @@
 #EXTM3U
-#EXTINF:-1,DFB Pokal: Bayer Leverkusen vs RB Leipzig - Dsports AR
-https://bgvnzw5k.fubo18.com/dsportsar/mono.m3u8?token=e79220ec7c2a3d9a2c0e6fbcf868ba5de238f8a4-64-1796241297-1796223297
-#EXTINF:-1,DFB Pokal: Bayer Leverkusen vs RB Leipzig - Dsports | OP2
-https://am91cm5leq.fubo18.com/dsports_op2/mono.m3u8?token=fe3e95bfd65ee5bc159b8a9226c9930ac3f462b3-20-1796241313-1796223313
-#EXTINF:-1,DFB Pokal: Bayer Leverkusen vs RB Leipzig - Dsports
-https://bgvnzw5k.fubo18.com/dsports/mono.m3u8?token=b589fffc5661f52bd5fcd53134d0369d815f5978-63-1796241346-1796223346
-#EXTINF:-1,DFB Pokal: Bayer Leverkusen vs RB Leipzig - ESPN2 MX
-https://yxdlc29tzq.fubo18.com/espn2mx/mono.m3u8?token=31f03004e9c10050d1ea38028f16b78120aad6bf-78-1796241362-1796223362
-#EXTINF:-1,DFB Pokal: 1. FC Kaiserslautern vs Friburgo - Dsports 2
-https://dw5pdgvk.fubo18.com/dsports2/mono.m3u8?token=2943a193642ba8b91f30c344ff77071c7b7e24e4-21-1796241379-1796223379
-#EXTINF:-1,DFB Pokal: 1. FC Kaiserslautern vs Friburgo - Dsports 2 | OP2
-https://a2lja3m.fubo18.com/dsports2_op2/mono.m3u8?token=d262ad0193518452f811d6bf0588a5b25cd9fc19-52-1796241412-1796223412
-#EXTINF:-1,World Cup - Women - Qualification Concacaf: El Salvador Femenil vs Costa Rica Femenil - TUDN USA HD
-https://ym9yzq.fubo18.com/foxone1/mono.m3u8?token=7b9a41b8f33d0f0247db053f3f297db15757fb68-2c-1796241461-1796223461
-#EXTINF:-1,World Cup - Women - Qualification Concacaf: El Salvador Femenil vs Costa Rica Femenil - TUDN USA
-https://b2zmawnpyww.fubo18.com/tudn/mono.m3u8?token=622b88a124da38d86a4de05d69f259e66fa1bfa0-aa-1796241477-1796223477
-#EXTINF:-1,LaLiga: Real Sociedad vs Real Madrid - ESPN
-https://am91cm5leq.fubo18.com/espn/mono.m3u8?token=acc27ff1a770a43fad5e016bdcafb404f75a6246-67-1796241527-1796223527
-#EXTINF:-1,LaLiga: Real Sociedad vs Real Madrid - Disney+
-https://dw5pdgvk.fubo18.com/disney1/mono.m3u8?token=9ab8674f58fe8d181eb7916d19ee1b760b7c47a0-62-1796241543-1796223543
-#EXTINF:-1,LaLiga: Real Sociedad vs Real Madrid - ESPN Deportes
-https://ewvz.fubo18.com/espndeportes/mono.m3u8?token=7cacece6728e3632258149c9169eef9e7e8cb244-f9-1796241576-1796223576
-#EXTINF:-1,LaLiga: Real Sociedad vs Real Madrid - ESPN ARG
-https://y2fzdgxl.fubo18.com/espnar/mono.m3u8?token=194fda1085e2729d9b1716e32e3170908fb1ac8f-2c-1796241592-1796223592
-#EXTINF:-1,Premier League: Chelsea vs Crystal Palace - ESPN2
-https://dw5pdgvk.fubo18.com/espn2/mono.m3u8?token=f8af4441d4b59e7a6afc80f0d48ec8baf1dea728-6b-1796241625-1796223625
-#EXTINF:-1,Premier League: Liverpool vs Sunderland - ESPN3
-https://yxdlc29tzq.fubo18.com/espn3/mono.m3u8?token=e1bb69963916bc3fc97190caaaf55e640e52c6df-5b-1796241707-1796223707
-#EXTINF:-1,Premier League: Liverpool vs Sunderland - Universo
-https://bgvnzw5k.fubo18.com/universo/mono.m3u8?token=a55aa1a483a20dd2dfdb7cd92e4de6e01f940051-f1-1796241756-1796223756
-#EXTINF:-1,DFB Pokal: Eintracht Fráncfort vs Borussia Dortmund - Dsports +
-https://bmf0aw9u.fubo18.com/dsportsplus/mono.m3u8?token=05be6dd4eb3b5755bd6d3abcc8646ac0bd249544-50-1796241788-1796223788
-#EXTINF:-1,DFB Pokal: Eintracht Fráncfort vs Borussia Dortmund - DSports + I OP2
-https://a2lja3m.fubo18.com/dsportsplus_op2/mono.m3u8?token=34e41f5218d8e833b3005e9bc21ed9182b06f0a9-f1-1796241805-1796223805
-#EXTINF:-1,Coppa Italia: Como vs Cremonese - Dsports 2
-https://b2zmawnpyww.fubo18.com/dsports2/mono.m3u8?token=9fe9c25ac3fe0e5ba8f0a467f9af963618f4ac81-e-1796241838-1796223838
-#EXTINF:-1,Coppa Italia: Como vs Cremonese - Dsports 2 | OP2
-https://bmf0aw9u.fubo18.com/dsports2_op2/mono.m3u8?token=0784ae8729244d82bb11d6b504e3da46cf597dc9-a5-1796241854-1796223854
-#EXTINF:-1,Premier League: Brentford vs Arsenal - ESPN
-https://am91cm5leq.fubo18.com/espn/mono.m3u8?token=961cf22bd3362a238cd3c44d02064b8abd111214-89-1796241920-1796223920
-#EXTINF:-1,Premier League: Brentford vs Arsenal - ESPN ARG
-https://ewvz.fubo18.com/espnar/mono.m3u8?token=bbde2f9bc8e5992c38cf1ac7900e8757ac92f5bd-50-1796241969-1796223969
-#EXTINF:-1,LaLiga: Barcelona vs Atlético de Madrid - Dsports AR
-https://b2zmawnpyww.fubo18.com/dsportsar/mono.m3u8?token=f9d8eaaed300797223891abcf08aef54df405ba4-b9-1796242001-1796224001
-#EXTINF:-1,LaLiga: Barcelona vs Atlético de Madrid - Dsports | OP2
-https://b2zmawnpyww.fubo18.com/dsports_op2/mono.m3u8?token=c806558166ee260e3693ae0a25584a1a264dc6a1-6e-1796242018-1796224018
-#EXTINF:-1,LaLiga: Barcelona vs Atlético de Madrid - ESPN Deportes
-https://a2lja3m.fubo18.com/espndeportes/mono.m3u8?token=bcb218998dcbe90d47aaae3acb250596ac4d9ba4-2e-1796242051-1796224051
-#EXTINF:-1,LaLiga: Barcelona vs Atlético de Madrid - Dsports
-https://dglvz29s.fubo18.com/dsports/mono.m3u8?token=a04b45f2de0ba1707e007741675cd67cd8e8c0d0-97-1796242067-1796224067
-#EXTINF:-1,World Cup - Women - Qualification Concacaf: Panamá Femenil vs Haití Femenil - TUDN USA
-https://dw5pdgvk.fubo18.com/tudn/mono.m3u8?token=a7a8fe24b62c62377dfdecee8faad3c8b6f576c6-8c-1796242116-1796224116
-#EXTINF:-1,World Cup - Women - Qualification Concacaf: Panamá Femenil vs Haití Femenil - TUDN USA HD
-https://bmf0aw9u.fubo18.com/foxone1/mono.m3u8?token=12d2ec33c85fd2ee33b356a879cad1f1c868369d-ed-1796242148-1796224148
-#EXTINF:-1,Primera B: Recoleta vs San Luis - TNT Sports CHILE
-https://c2f2zq.fubo18.com/tntsports1chile/mono.m3u8?token=b0eec28cef760e99e334b40bd3455398e8fc8bf9-76-1796242198-1796224198
-#EXTINF:-1,Copa Argentina: Boca Juniors vs Platense - TYC Sports
-https://a2lja3m.fubo18.com/tycsports/mono.m3u8?token=b6524ceb2322482cd69de3c0d094582765213e4c-22-1796242214-1796224214
-#EXTINF:-1,Liga BetPlay: Once Caldas vs Independiente Medellín - Win Sports +
-https://y2fzdgxl.fubo18.com/winsportsplus/mono.m3u8?token=aa00724422ad8fe5c0db7a42c12e8e941c4a4025-ea-1796242247-1796224247
-#EXTINF:-1,NBA: Detroit Pistons vs Memphis Grizzlies - ESPN MX
-https://am91cm5leq.fubo18.com/espnmx/mono.m3u8?token=f982d8f4f14a06fad1c20cea1ce007e67d6536ff-4e-1796242296-1796224296
-#EXTINF:-1,Brasileirão: Bahia vs Atlético Mineiro - Premiere 7 BR
-https://c2f2zq.fubo18.com/premiere7/mono.m3u8?token=c98c1eceba92e9db052fdcb9f0c3694f017661af-8-1796242328-1796224328
-#EXTINF:-1,Brasileirão: Red Bull Bragantino vs Fluminense - Premiere 2 BR
-https://dw5pdgvk.fubo18.com/premiere2/mono.m3u8?token=8cb657595412f673d25b3302abc9f251eecac3c8-6d-1796242345-1796224345
-#EXTINF:-1,Brasileirão: Flamengo vs Chapecoense-sc - Premiere BR
-https://bmf0aw9u.fubo18.com/premiere1/mono.m3u8?token=0168a86b3ce16e289c990e6a6bd9e0ddd54c00e3-43-1796242361-1796224361
-#EXTINF:-1,Brasileirão: Grêmio vs Mirassol - Premiere 4 BR
-https://am91cm5leq.fubo18.com/premiere4/mono.m3u8?token=bb4223f4d00091962303553eaeafa0fcedfb051f-25-1796242377-1796224377
-#EXTINF:-1,Brasileirão: Remo vs Corinthians - Premiere 6 BR
-https://b2zmawnpyww.fubo18.com/premiere6/mono.m3u8?token=e78b3018b582e7a038f5c1a008fcb98fea57c0fb-24-1796242394-1796224394
-#EXTINF:-1,Brasileirão: Santos vs Botafogo - Premiere 5 BR
-https://am91cm5leq.fubo18.com/premiere5/mono.m3u8?token=860501d6fee4cad9875c6e3eeeb6b224bd29e8be-e6-1796242410-1796224410
-#EXTINF:-1,Brasileirão: Santos vs Botafogo - Azteca Deportes
-https://c2f2zq.fubo18.com/azteca_deportes/mono.m3u8?token=232ffb1181395d61bcfab3f1c20af35ef63d1fc2-e0-1796242427-1796224427
-#EXTINF:-1,Brasileirão: Palmeiras vs Coritiba - Premiere 3 BR
-https://c2f2zq.fubo18.com/premiere3/mono.m3u8?token=f6686c26ace9f0a0e426d313cd688f96c72b4b92-ba-1796242443-1796224443
-#EXTINF:-1,Brasileirão: Palmeiras vs Coritiba - Azteca Deportes
-https://a2lja3m.fubo18.com/azteca_deportes/mono.m3u8?token=ca141df57799767494db299ce25ab88d084b8f96-d-1796242459-1796224459
-#EXTINF:-1,Brasileirão: Palmeiras vs Coritiba - Liga1max
-https://y2fzdgxl.fubo18.com/liga1max/mono.m3u8?token=d349fdedbe57c15be2156bd2c5ceb6b9ca688be8-22-1796242476-1796224476
-#EXTINF:-1,Brasileirão: Palmeiras vs Coritiba - Liga1max OP2
-https://dw5pdgvk.fubo18.com/liga1max_op2/mono.m3u8?token=f637c6f93992723e03c845c71d6f42c337771879-25-1796242509-1796224509
+#EXTINF:-1,NBA: Boston Celtics vs Charlotte Hornets - NBA 03
+https://b2zmawnpyww.fubo18.com/nba03/mono.m3u8?token=357e6fa98509d4458d7b4e507757073b665376da-3c-1796283614-1796265614
 #EXTINF:-1,NHL: Montreal Canadiens vs Tampa Bay Lightning - ESPN3
-https://a2lja3m.fubo18.com/espn3/mono.m3u8?token=09181abd653f809a255d423978b1ac65f5e8761e-7f-1796242574-1796224574
+https://ym9yzq.fubo18.com/espn3/mono.m3u8?token=fd552d0c390851c3b008a32c69fbcb1d840b52d1-91-1796283631-1796265631
 #EXTINF:-1,NHL: Montreal Canadiens vs Tampa Bay Lightning - Disney+
-https://y2fzdgxl.fubo18.com/disney1/mono.m3u8?token=1d679608eedd3e4fa012ef69ab67c65074b407a3-35-1796242590-1796224590
+https://bmf0aw9u.fubo18.com/disney1/mono.m3u8?token=5f75f7f658c9550ae8b057f8aff79c8b024c682d-69-1796283647-1796265647
+#EXTINF:-1,CONCACAF Central American Cup: CS Cartagines vs LD Alajuelense - Disney+
+https://bgvnzw5k.fubo18.com/disney4/mono.m3u8?token=18fe20c195b45781aa5c3199c3ea4f74482fca27-ed-1796283680-1796265680
 #EXTINF:-1,NBA: New Orleans Pelicans vs Los Angeles Lakers - NBA 06
-https://yxdlc29tzq.fubo18.com/nba06/mono.m3u8?token=b75186298eed62a65321fd8d81491df7771846bd-5a-1796242640-1796224640
+https://b2zmawnpyww.fubo18.com/nba06/mono.m3u8?token=203f91589831f697ba2cc02f5ca965f6787607c2-37-1796283696-1796265696
 #EXTINF:-1,NBA: Atlanta Hawks vs Indiana Pacers - NBA 05
-https://ewvz.fubo18.com/nba05/mono.m3u8?token=ffa16f38bdf74e08d65e48c889503a398dc04642-85-1796242656-1796224656
+https://a2lja3m.fubo18.com/nba05/mono.m3u8?token=0ad3244c11a4ff54354a5e0b699ef752678d0dd6-c9-1796283713-1796265713
+#EXTINF:-1,NBA: San Antonio Spurs vs Toronto Raptors - NBA 09
+https://a2lja3m.fubo18.com/nba09/mono.m3u8?token=1ecca91eb5363b1dab62572926aa6801e05d3c27-8c-1796283729-1796265729
+#EXTINF:-1,NBA: Oklahoma City Thunder vs Brooklyn Nets - NBA 04
+https://yxdlc29tzq.fubo18.com/nba04/mono.m3u8?token=f497b9162533bc94b00874b893b30e5704950d8b-87-1796283745-1796265745
 #EXTINF:-1,NBA: Dallas Mavericks vs Orlando Magic - NBA 08
-https://b2zmawnpyww.fubo18.com/nba08/mono.m3u8?token=ddf5a358de6594797694a93f205f8ee861dcb0c2-c6-1796242705-1796224705
+https://ym9yzq.fubo18.com/nba08/mono.m3u8?token=93921cad019191a813f97723b6d990ec4708ce72-2-1796283762-1796265762
 #EXTINF:-1,NBA: Milwaukee Bucks vs New York Knicks - NBA 07
-https://a2lja3m.fubo18.com/nba07/mono.m3u8?token=9006bb1dd7de37d9e171fd2e022622ac080926d4-e1-1796242721-1796224721
+https://y2fzdgxl.fubo18.com/nba07/mono.m3u8?token=afd3cd2e1e04d5eccd38340fc75a700a2976de4b-8d-1796283778-1796265778
+#EXTINF:-1,NHL: St. Louis Blues vs Pittsburgh Penguins - Disney+
+https://b2zmawnpyww.fubo18.com/disney2/mono.m3u8?token=cb833729993467891e5bdd13d3253ad06f7a670b-48-1796283795-1796265795
 #EXTINF:-1,Liga BetPlay: Atlético Nacional vs Independiente Santa Fe - Win Sports +
-https://ewvz.fubo18.com/winsportsplus/mono.m3u8?token=74bcec7e0c864aae26dc2cbe0935c865dd6949d7-63-1796242754-1796224754
+https://bgvnzw5k.fubo18.com/winsportsplus/mono.m3u8?token=a4a38b99fba223a68f56388730e705a536eb4a4e-1a-1796283811-1796265811
+#EXTINF:-1,Liga BetPlay: Atlético Nacional vs Independiente Santa Fe - Win Sprots + HD
+https://ewvz.fubo18.com/winsports2/mono.m3u8?token=e9601e79597abbe10b807e07b9c2fcc2f2f59d6e-5d-1796283827-1796265827
 #EXTINF:-1,Liga BetPlay: Atlético Nacional vs Independiente Santa Fe - FOX Deportes
-https://am91cm5leq.fubo18.com/foxdeportes/mono.m3u8?token=7f92800a937afa7810b52fc60b2a3aa92db1a606-ea-1796242787-1796224787
+https://am91cm5leq.fubo18.com/foxdeportes/mono.m3u8?token=e7c997545562197d63cfa18d42115661f4300394-58-1796283844-1796265844
 #EXTINF:-1,Liga MX: Toluca vs Cruz Azul - TUDN USA HD
-https://y2fzdgxl.fubo18.com/foxone1/mono.m3u8?token=9b062cdf99b0ce116a5b9f1ca3f53d05434f8839-4a-1796242820-1796224820
+https://dglvz29s.fubo18.com/foxone1/mono.m3u8?token=0f81daccced47f58fdbfa64aee8f6621a3044e81-bb-1796283894-1796265894
 #EXTINF:-1,Liga MX: Toluca vs Cruz Azul - TUDN USA
-https://bgvnzw5k.fubo18.com/tudn/mono.m3u8?token=4bdc4e159117cb4f6731cc2ffed15d7e9b49ac55-ea-1796242836-1796224836
+https://dglvz29s.fubo18.com/tudn/mono.m3u8?token=0a90e42420e1cc2f047094f8e7dd952ea8fc7c11-aa-1796283910-1796265910
 #EXTINF:-1,Liga MX: Toluca vs Cruz Azul - Azteca 7
-https://dw5pdgvk.fubo18.com/azteca7/mono.m3u8?token=37a3ddbc91e3d9bc600170846c7e0bd3ce3f7991-b7-1796242852-1796224852
+https://bmf0aw9u.fubo18.com/azteca7/mono.m3u8?token=96a03f066d411bd599c2c4d51bf5f5c389fd737e-1d-1796283926-1796265926
 #EXTINF:-1,Liga MX: Toluca vs Cruz Azul - TUDN MX
-https://ym9yzq.fubo18.com/tudn_mx/mono.m3u8?token=808ffea6f1ff7a34c40495e53dd3cdf1a1ce2e0e-51-1796242886-1796224886
+https://b2zmawnpyww.fubo18.com/tudn_mx/mono.m3u8?token=1b6bc03f5d67733bdf685525027bd99be9f05009-1b-1796283960-1796265960
 #EXTINF:-1,Liga MX: Toluca vs Cruz Azul - Azteca Deportes
-https://dw5pdgvk.fubo18.com/azteca_deportes/mono.m3u8?token=53af2b23669f5e2cfc953dae5c906c5eae518a1f-3c-1796242902-1796224902
+https://dglvz29s.fubo18.com/azteca_deportes/mono.m3u8?token=b8d809ca13749e299f71adfb8cc634cc741e8016-1a-1796283976-1796265976
 #EXTINF:-1,Liga MX: Toluca vs Cruz Azul - Canal 5 MX
-https://ym9yzq.fubo18.com/canal5/mono.m3u8?token=2e1087810957fd3f35dbd5656974a26651dd7214-c9-1796242919-1796224919
+https://dglvz29s.fubo18.com/canal5/mono.m3u8?token=5b4162a8e16e0321cffe8626320c722c66ebe4b4-a5-1796283992-1796265992
+#EXTINF:-1,NBA: Phoenix Suns vs Sacramento Kings - NBA 10
+https://c2f2zq.fubo18.com/nba10/mono.m3u8?token=d3144097ebd651f55b53f128bb403bbe789d4cdf-d3-1796284025-1796266025
+#EXTINF:-1,NHL: Utah Mammoth vs Winnipeg Jets - Disney+
+https://b2zmawnpyww.fubo18.com/disney3/mono.m3u8?token=dfde6999aac2b3e0d44a52d2a9177f0825e368e8-f2-1796284041-1796266041
 #EXTINF:-1,NBA: LA Clippers vs Minnesota Timberwolves - NBA 11
-https://c2f2zq.fubo18.com/nba11/mono.m3u8?token=2a91cdacf9d4c7b1f6f49aa141878b72e7071267-66-1796242984-1796224984
+https://bmf0aw9u.fubo18.com/nba11/mono.m3u8?token=b2850566977b31d729b0969a1476e139821df862-7c-1796284058-1796266058
