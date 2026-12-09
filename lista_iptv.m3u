@@ -1,45 +1,67 @@
 #EXTM3U
-#EXTINF:-1,UEFA Champions League: Viking vs Feyenoord - ESPN2
-https://bmf0aw9u.fubo18.com/espn2/mono.m3u8?token=1abc652132f5d1b9bd98f9f072a9ed26b75d56cf-93-1796775544-1796757544
-#EXTINF:-1,UEFA Champions League: Viking vs Feyenoord - Disney+
-https://y2fzdgxl.fubo18.com/disney4/mono.m3u8?token=edf66e6c03be34949ccda1683abd0c553acbefd3-b2-1796775560-1796757560
-#EXTINF:-1,UEFA Champions League: Villarreal vs Sabah FA - ESPN
-https://am91cm5leq.fubo18.com/espn/mono.m3u8?token=a5a96484fcbffef4f7af08be3fa23ad538c7ca26-86-1796775593-1796757593
-#EXTINF:-1,UEFA Champions League: Villarreal vs Sabah FA - Disney+
-https://ewvz.fubo18.com/disney5/mono.m3u8?token=9a85602caf46200ac7db27bbe5c7a082de442503-96-1796775609-1796757609
-#EXTINF:-1,UEFA Champions League: Villarreal vs Sabah FA - Fox Sports
-https://y2fzdgxl.fubo18.com/foxsports/mono.m3u8?token=f32aec13ea545f1301b93143446c7b71ec327c5b-50-1796775643-1796757643
-#EXTINF:-1,UEFA Champions League: Villarreal vs Sabah FA - TUDN USA HD
-https://dglvz29s.fubo18.com/foxone1/mono.m3u8?token=fe524f46caca9ed867be843984efbd02c984e183-82-1796775659-1796757659
-#EXTINF:-1,UEFA Champions League: Villarreal vs Sabah FA - TUDN USA
-https://ewvz.fubo18.com/tudn/mono.m3u8?token=ac3a8a8336f43aee76586e486562176decf38cc6-0-1796775675-1796757675
-#EXTINF:-1,UEFA Champions League: AEK Athens FC vs Galatasaray - ESPN6
-https://ym9yzq.fubo18.com/espn6/mono.m3u8?token=f13482ef360cccf0d1c8d2d32b8e11f65fbe9a5a-b3-1796775741-1796757741
-#EXTINF:-1,UEFA Champions League: Bayern Múnich vs Slavia Praga - Fox Sports 2
-https://b2zmawnpyww.fubo18.com/foxsports2/mono.m3u8?token=f87370d0b1b261ded164a38e0e438ccc70dd9078-ff-1796775823-1796757823
-#EXTINF:-1,UEFA Champions League: Manchester United vs RB Leipzig - ESPN7
-https://dw5pdgvk.fubo18.com/espn7/mono.m3u8?token=6eb5453ffcadcc9937d3e5f2cbf2c462e742a879-1e-1796775857-1796757857
-#EXTINF:-1,UEFA Champions League: Nápoles vs Brujas - ESPN4
-https://dglvz29s.fubo18.com/espn4/mono.m3u8?token=5bb5b8f8cc9f2dca0e2b3594aa39dd8803dc58f3-c8-1796775923-1796757923
-#EXTINF:-1,UEFA Champions League: Aston Villa vs París Saint-Germain - ESPN5
-https://ym9yzq.fubo18.com/espn5/mono.m3u8?token=abc0f9e225d0bcdbfb8a9e959540728ee3f550a5-48-1796775972-1796757972
-#EXTINF:-1,UEFA Champions League: Barcelona vs Manchester City - TUDN USA HD
-https://bmf0aw9u.fubo18.com/foxone1/mono.m3u8?token=309a5ca4998c1ae09f9aaa6a8b78b05446290718-f6-1796776037-1796758037
-#EXTINF:-1,UEFA Champions League: Barcelona vs Manchester City - TUDN USA
-https://am91cm5leq.fubo18.com/tudn/mono.m3u8?token=97915bc7ec68ee7ba23a237aae3d4e81826e2d1d-3c-1796776070-1796758070
-#EXTINF:-1,UEFA Champions League: Barcelona vs Manchester City - Unimas
-https://bgvnzw5k.fubo18.com/unimas/mono.m3u8?token=8e19538cfa7589950a834d33079b36a6543838c4-b7-1796776086-1796758086
-#EXTINF:-1,Primera B: Real Cartagena vs Envigado - Win Sports
-https://ewvz.fubo18.com/winsports/mono.m3u8?token=973a7ea9ddb5382905eca5160088663ede185b67-90-1796776103-1796758103
-#EXTINF:-1,Primera B: Real Cartagena vs Envigado - Win Sports +
-https://bgvnzw5k.fubo18.com/winsportsplus/mono.m3u8?token=39994e52390ab68f9e7f428b5872c13a04d725fd-90-1796776119-1796758119
-#EXTINF:-1,Liga 1: Universitario vs Alianza Lima - Liga1max
-https://yxdlc29tzq.fubo18.com/liga1max/mono.m3u8?token=c3adb96e2b7e3fc820cffedd5cf411de9902ce5b-30-1796776136-1796758136
-#EXTINF:-1,Liga 1: Universitario vs Alianza Lima - Liga1max OP2
-https://ewvz.fubo18.com/liga1max_op2/mono.m3u8?token=dc706fdfd4843664159053fce9a6292d95f977ed-88-1796776169-1796758169
-#EXTINF:-1,Liga BetPlay: América de Cali vs Atlético Bucaramanga - Win Sports +
-https://dw5pdgvk.fubo18.com/winsportsplus/mono.m3u8?token=cc3fcf35b972404da41d3e93f4251406c40fcc1e-11-1796776186-1796758186
-#EXTINF:-1,Liga BetPlay: Millonarios vs Deportivo Cali - Win Sports +
-https://am91cm5leq.fubo18.com/winsportsplus/mono.m3u8?token=c2624ada0c3cd7d7d69e79313d27628f63971082-4-1796776219-1796758219
-#EXTINF:-1,Liga BetPlay: Millonarios vs Deportivo Cali - FOX Deportes
-https://b2zmawnpyww.fubo18.com/foxdeportes/mono.m3u8?token=9df66b94941822d8f944827e4f9ba4c4a4b509db-33-1796776252-1796758252
+#EXTINF:-1,LaLiga: Rayo Vallecano vs Athletic Club - Disney+
+https://ym9yzq.fubo18.com/disney5/mono.m3u8?token=6b4797e7fe44fca722ac51caba12f716c889f38c-7b-1796863926-1796845926
+#EXTINF:-1,LaLiga: Rayo Vallecano vs Athletic Club - ESPN Deportes
+https://ewvz.fubo18.com/espndeportes/mono.m3u8?token=28924a566311337639642eab4acc19e146d7cdc3-4-1796863942-1796845942
+#EXTINF:-1,Segunda División: FC Andorra vs Mallorca - LaLiga TV Hypermotion 2
+https://c2f2zq.fubo18.com/hypermotion2/mono.m3u8?token=f1319d5694a356e46a2a09755b683fab5f1d4023-8f-1796863959-1796845959
+#EXTINF:-1,Segunda División: Castellón vs Eibar - LaLiga TV Hypermotion 3
+https://dw5pdgvk.fubo18.com/hypermotion3/mono.m3u8?token=24f80ed24de5556211855cfc3b12a100775c0f5a-47-1796863975-1796845975
+#EXTINF:-1,Segunda División: Granada CF vs Tenerife - LaLiga TV Hypermotion 
+https://am91cm5leq.fubo18.com/hypermotion1/mono.m3u8?token=79a0f16ef5f2a6f5340a3fc4222f29d53e94ab5d-54-1796863991-1796845991
+#EXTINF:-1,Championship: Southampton vs Burnley - Disney+
+https://dglvz29s.fubo18.com/disney13/mono.m3u8?token=06178a44e9f90c205a46c9776a062555f2e03d3f-bd-1796864008-1796846008
+#EXTINF:-1,Championship: Southampton vs Burnley - ESPN2 MX
+https://ewvz.fubo18.com/espn2mx/mono.m3u8?token=768c7324895d5431e05a2a03e1dacca26504f7b9-6f-1796864024-1796846024
+#EXTINF:-1,UEFA Champions League: LASK Linz vs Fenerbahçe - ESPN7
+https://dglvz29s.fubo18.com/espn7/mono.m3u8?token=fb12617f86b0a68f2791780225d65a6bcf669b54-9a-1796864040-1796846040
+#EXTINF:-1,UEFA Champions League: LASK Linz vs Fenerbahçe - Disney+
+https://dglvz29s.fubo18.com/disney8/mono.m3u8?token=68684ff7616f9ed4771172073227e13145e37299-5-1796864057-1796846057
+#EXTINF:-1,UEFA Champions League: Lens vs Bodø/Glimt - ESPN4
+https://c2f2zq.fubo18.com/espn4/mono.m3u8?token=f9d18dcee3a75c944795e2030d5328dff7c66304-ef-1796864090-1796846090
+#EXTINF:-1,UEFA Champions League: Lens vs Bodø/Glimt - Disney+
+https://yxdlc29tzq.fubo18.com/disney9/mono.m3u8?token=cee8602a27d43616658bbc64b46e60ea0b998734-93-1796864106-1796846106
+#EXTINF:-1,UEFA Champions League: Stuttgart vs Lille - ESPN6
+https://dglvz29s.fubo18.com/espn6/mono.m3u8?token=48c84fbb6fb4cb97c1d4943deb87f1d292c3c782-c-1796864139-1796846139
+#EXTINF:-1,UEFA Champions League: Stuttgart vs Lille - Disney+
+https://dglvz29s.fubo18.com/disney12/mono.m3u8?token=2f957b2cf3bf671555b747229a277d5e5dddfa46-31-1796864155-1796846155
+#EXTINF:-1,UEFA Champions League: Liverpool vs Oporto - ESPN2
+https://am91cm5leq.fubo18.com/espn2/mono.m3u8?token=1da71e65aed25cd10b1d1f6884587b30271f7fa4-43-1796864188-1796846188
+#EXTINF:-1,UEFA Champions League: Liverpool vs Oporto - Disney+
+https://y2fzdgxl.fubo18.com/disney10/mono.m3u8?token=c0ba063318d20b5ce2ba8af49d12c8124ba01014-c4-1796864204-1796846204
+#EXTINF:-1,UEFA Champions League: Liverpool vs Oporto - Fox Sports 2
+https://yxdlc29tzq.fubo18.com/foxsports2/mono.m3u8?token=e3b59bb157cd43490213ec2fc0e4f40a2d3d1b13-ce-1796864237-1796846237
+#EXTINF:-1,UEFA Champions League: Liverpool vs Oporto - TUDN USA
+https://b2zmawnpyww.fubo18.com/tudn/mono.m3u8?token=8c695168628d08ecfcf31f0885c87f50a1cb82a8-82-1796864270-1796846270
+#EXTINF:-1,UEFA Champions League: Liverpool vs Oporto - Unimas
+https://a2lja3m.fubo18.com/unimas/mono.m3u8?token=0803fc57af094d8813b578c28206ec1423ccc165-bf-1796864286-1796846286
+#EXTINF:-1,UEFA Champions League: Arsenal vs Real Madrid - ESPN
+https://b2zmawnpyww.fubo18.com/espn/mono.m3u8?token=874c0df1551befd89f748da772038b9e5c0ec620-2-1796864353-1796846353
+#EXTINF:-1,UEFA Champions League: Arsenal vs Real Madrid - Disney+
+https://dw5pdgvk.fubo18.com/disney6/mono.m3u8?token=bdfae2205a020e53c80e9b174184019713c90b5b-17-1796864370-1796846370
+#EXTINF:-1,UEFA Champions League: Arsenal vs Real Madrid - Fox Sports
+https://yxdlc29tzq.fubo18.com/foxsports/mono.m3u8?token=9d565f70979eacabf2511824eb0ec1ae1259c4de-4b-1796864386-1796846386
+#EXTINF:-1,UEFA Champions League: PSV Eindhoven vs Atlético de Madrid - ESPN5
+https://dw5pdgvk.fubo18.com/espn5/mono.m3u8?token=3cac1bd25defeb69fef0028c70afe1b531125ee8-96-1796864436-1796846436
+#EXTINF:-1,UEFA Champions League: PSV Eindhoven vs Atlético de Madrid - Disney+
+https://am91cm5leq.fubo18.com/disney11/mono.m3u8?token=f8d846e1eacc9967a1ce400879c95d375ac19e2b-bc-1796864452-1796846452
+#EXTINF:-1,UEFA Champions League: Borussia Dortmund vs Inter de Milán - ESPN3
+https://c2f2zq.fubo18.com/espn3/mono.m3u8?token=7429e22e4a0353c39f6770039f27cddfd79e30ef-c7-1796864485-1796846485
+#EXTINF:-1,UEFA Champions League: Borussia Dortmund vs Inter de Milán - Disney+
+https://dglvz29s.fubo18.com/disney7/mono.m3u8?token=0a9b7dff2f80c2416ef60cf0eafe939b5ff84e64-dc-1796864501-1796846501
+#EXTINF:-1,Amistoso Internacional: Perú vs Panamá - Bicolor PREMIUM
+https://bmf0aw9u.fubo18.com/bicolortv/mono.m3u8?token=9a3305fff64032f2fc26b51f3bbd7bdcc5ec62fe-9-1796864567-1796846567
+#EXTINF:-1,Primera B: Antofagasta vs San Luis - TNT Sports Premiun CL
+https://dglvz29s.fubo18.com/tntsportschile/mono.m3u8?token=101caaebdcc379afde0b511cbeaef7b4ec9fce05-55-1796864583-1796846583
+#EXTINF:-1,NHL: New Jersey Devils vs Detroit Red Wings - ESPN3
+https://bgvnzw5k.fubo18.com/espn3/mono.m3u8?token=03d0c0e485524bee3a7ee29fd1160312df203b49-93-1796864616-1796846616
+#EXTINF:-1,Liga BetPlay: Atlético Nacional vs Once Caldas - Win Sports
+https://b2zmawnpyww.fubo18.com/winsports/mono.m3u8?token=5d843429b25fcb958948b8af28cf37806af5724f-7f-1796864666-1796846666
+#EXTINF:-1,Liga BetPlay: Independiente Santa Fe vs Independiente Medellín - Win Sports +
+https://a2lja3m.fubo18.com/winsportsplus/mono.m3u8?token=bed59ad01ac52cb951a5bfacc643c5a346d06cce-84-1796864683-1796846683
+#EXTINF:-1,Primera División: LD Alajuelense vs Deportivo Saprissa - FUTV
+https://yxdlc29tzq.fubo18.com/futv/mono.m3u8?token=c21fca6cbfb0b740412ecdab6730aeb7dc73bf89-81-1796864732-1796846732
+#EXTINF:-1,Liga MX Femenil: Guadalajara Femenil vs Monterrey Femenil - Universo
+https://yxdlc29tzq.fubo18.com/universo/mono.m3u8?token=a7ba7f63f186e9dc5fc27bbd5932f7925fd4d50f-ba-1796864749-1796846749
+#EXTINF:-1,Liga MX Femenil: Guadalajara Femenil vs Monterrey Femenil - FOX Deportes
+https://b2zmawnpyww.fubo18.com/foxdeportes/mono.m3u8?token=d7383b5d88e34517b831a76f9f019d132f69fd89-f7-1796864765-1796846765
