@@ -1,41 +1,59 @@
 #EXTM3U
-#EXTINF:-1,Liga 1: Alianza Lima vs Universitario (17:00:00) - Liga1max
-https://c2f2zq.fubo18.com/liga1max/mono.m3u8?token=51e9e79790ce987aaf33e5ebe14d201294f112e2-32-1797225505-1797207505
-#EXTINF:-1,NBA: Indiana Pacers vs Detroit Pistons (17:00:00) - NBA 03
-https://b2zmawnpyww.fubo18.com/nba03/mono.m3u8?token=b75f0b7e94fbe38b18238d1b0f1cdbe5c1daf915-e4-1797225505-1797207505
-#EXTINF:-1,NFL: Seattle Seahawks vs New York Giants (16:25:00) - Disney+
-https://dglvz29s.fubo18.com/disney40/mono.m3u8?token=7661582b45023b1a22d084548d06971f882bb7c4-87-1797225505-1797207505
-#EXTINF:-1,NBA: Chicago Bulls vs Houston Rockets (18:00:00) - NBA 04
-https://bgvnzw5k.fubo18.com/nba04/mono.m3u8?token=1f981db4a1a858ae8346fc85b5122062b3f8cf7e-c0-1797225510-1797207510
-#EXTINF:-1,Liga 1: Alianza Lima vs Universitario (17:00:00) - Liga1max OP2
-https://yxdlc29tzq.fubo18.com/liga1max_op2/mono.m3u8?token=2ac78aba5fcd43df2de91bb4363bb19c255ec769-8d-1797225511-1797207511
-#EXTINF:-1,Primera B: San Luis vs Antofagasta (18:30:00) - MAX 02
-https://yxdlc29tzq.fubo18.com/max2/mono.m3u8?token=330f1eee420563572918514bd9b1d465cc68dfd0-3e-1797225516-1797207516
-#EXTINF:-1,NBA: Chicago Bulls vs Houston Rockets (18:00:00) - ESPN4 MX
-https://a2lja3m.fubo18.com/espn4mx/mono.m3u8?token=d829db0925663a5e10fdd72841cd0d4aa6c551d6-4e-1797225516-1797207516
-#EXTINF:-1,NHL: New York Rangers vs Columbus Blue Jackets (18:00:00) - Disney+
-https://ym9yzq.fubo18.com/disney40/mono.m3u8?token=4761c85715a78322e9fb54ebbf549cd79d22dd46-89-1797225521-1797207521
-#EXTINF:-1,Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga (18:30:00) - Win Sports +
-https://yxdlc29tzq.fubo18.com/winsportsplus/mono.m3u8?token=9da4b585ddec5862e34a77ff884e373b3c3aeace-c9-1797225521-1797207521
-#EXTINF:-1,Primera B: San Luis vs Antofagasta (18:30:00) - TNT Sports Premiun CL
-https://ewvz.fubo18.com/tntsportschile/mono.m3u8?token=964c5b8a3fd3b0713452e0974efa68c6e53ed268-dd-1797225521-1797207521
-#EXTINF:-1,Liga BetPlay: Independiente Santa Fe vs Atlético Bucaramanga (18:30:00) - FOX Deportes
-https://a2lja3m.fubo18.com/foxdeportes/mono.m3u8?token=4e60d6372ac4158c36080c80f23ef79fed2d62a8-20-1797225527-1797207527
-#EXTINF:-1,NBA: San Antonio Spurs vs LA Clippers (19:00:00) - NBA 05
-https://am91cm5leq.fubo18.com/nba05/mono.m3u8?token=78746477b7ed9852652bfe245b4b12f9213c6741-c4-1797225532-1797207532
-#EXTINF:-1,NHL: St. Louis Blues vs Tampa Bay Lightning (20:00:00) - Disney+
-https://y2fzdgxl.fubo18.com/disney37/mono.m3u8?token=5c6bda8f7436f0f913b3e3e75f78f3c1add2e83c-d6-1797225537-1797207537
-#EXTINF:-1,NFL: Green Bay Packers vs Buffalo Bills (20:20:00) - ESPN2
-https://bgvnzw5k.fubo18.com/espn2/mono.m3u8?token=b94f6e0535f070707d6dc3360b839a0f4b53036e-1e-1797225537-1797207537
-#EXTINF:-1,NFL: Green Bay Packers vs Buffalo Bills (20:20:00) - ESPN MX
-https://ym9yzq.fubo18.com/espnmx/mono.m3u8?token=a2bf6962573931ed1fb265b612be6a00662324c0-d6-1797225542-1797207542
-#EXTINF:-1,NHL: Toronto Maple Leafs vs Anaheim Ducks (19:00:00) - Disney+
-https://y2fzdgxl.fubo18.com/disney36/mono.m3u8?token=e64389c06a92ddc9efd42e1aa0b019936bc7e298-c5-1797225548-1797207548
-#EXTINF:-1,NFL: Green Bay Packers vs Buffalo Bills (20:20:00) - Disney+
-https://a2lja3m.fubo18.com/disney38/mono.m3u8?token=2b00fa9007556ea9bd5f5d116bc0770df6e53499-7a-1797225553-1797207553
-#EXTINF:-1,Liga MX: Chivas vs Cruz Azul (21:07:00) - Telemundo
-https://bgvnzw5k.fubo18.com/telemundo/mono.m3u8?token=309f8a9970d9f403aeaff88152307c747dc15d0a-b3-1797225553-1797207553
-#EXTINF:-1,NBA: Sacramento Kings vs New Orleans Pelicans (21:00:00) - NBA 06
-https://c2f2zq.fubo18.com/nba06/mono.m3u8?token=755197ce5ea17fead54c859d6c056e4ff3186261-69-1797225558-1797207558
-#EXTINF:-1,Liga MX: Chivas vs Cruz Azul (21:07:00) - FOX Deportes
-https://y2fzdgxl.fubo18.com/foxdeportes/mono.m3u8?token=9f96eccd50856e10239cdf733ae4320a13929044-da-1797225563-1797207563
+#EXTINF:-1,Süper Lig: Gaziantep FK vs Beşiktaş (12:00:00) - Disney+
+https://dw5pdgvk.fubo18.com/disney1/mono.m3u8?token=f786ee84998148ab1057f01e41e232ef53ff3ae0-a8-1797288546-1797270546
+#EXTINF:-1,Süper Lig: Gaziantep FK vs Beşiktaş (12:00:00) - ESPN7
+https://dglvz29s.fubo18.com/espn7/mono.m3u8?token=e0b8ad6c45d902e24387374f11f4e63fcd25e6a2-6f-1797288546-1797270546
+#EXTINF:-1,Süper Lig: Gaziantep FK vs Beşiktaş (12:00:00) - Fox Sports 2
+https://bgvnzw5k.fubo18.com/foxsports2/mono.m3u8?token=d5321fb59b2b008f93567af6451f53b9b6b0c363-8-1797288551-1797270551
+#EXTINF:-1,Süper Lig: Gaziantep FK vs Beşiktaş (12:00:00) - BeIN Sports Ñ
+https://yxdlc29tzq.fubo18.com/beinsportes/mono.m3u8?token=3a7c9759f7a9b6ee9238feec830f92f56cf98418-94-1797288551-1797270551
+#EXTINF:-1,Serie A: Atalanta vs Génova (12:30:00) - Disney+
+https://dw5pdgvk.fubo18.com/disney2/mono.m3u8?token=d0001deddfcff64de023c2f5e94de8eb01ccb6c0-17-1797288556-1797270556
+#EXTINF:-1,Serie A: Atalanta vs Génova (12:30:00) - ESPN5
+https://bmf0aw9u.fubo18.com/espn5/mono.m3u8?token=66fe3160399c6983f451d650c90b59f6539ac9d5-af-1797288557-1797270557
+#EXTINF:-1,Serie A: Atalanta vs Génova (12:30:00) - Universo
+https://a2lja3m.fubo18.com/universo/mono.m3u8?token=3a165d5001b5ed98aea025bd9c02524d4f29bb21-c3-1797288561-1797270561
+#EXTINF:-1,Serie A: Atalanta vs Génova (12:30:00) - ESPN2 MX
+https://a2lja3m.fubo18.com/espn2mx/mono.m3u8?token=d3ce5f30a46673c7cef0caadcddaa0e61ffeab54-e0-1797288562-1797270562
+#EXTINF:-1,Eerste Divisie: FC Volendam vs FC Eindhoven (14:00:00) - ESPN1 NL
+https://ewvz.fubo18.com/espn1_nl/mono.m3u8?token=80e19ac5579669f257ca848087d49be1a64c957a-df-1797288566-1797270566
+#EXTINF:-1,Eerste Divisie: Emmen vs Helmond Sport (14:00:00) - ESPN2 NL
+https://c2f2zq.fubo18.com/espn2_nl/mono.m3u8?token=4178454fda0f4e0c147bc89da8f6dce3c8607027-5-1797288567-1797270567
+#EXTINF:-1,Serie A: Juventus vs Monza (14:45:00) - ESPN5
+https://dglvz29s.fubo18.com/espn5/mono.m3u8?token=611ea94ec75fa17bf9210ebff6f7e46fcffe9236-ef-1797288572-1797270572
+#EXTINF:-1,LaLiga: Espanyol vs Celta de Vigo (15:00:00) - Dsports AR
+https://yxdlc29tzq.fubo18.com/dsportsar/mono.m3u8?token=d109754f0acf9521848d24c50d045639fd20524a-f0-1797288578-1797270578
+#EXTINF:-1,Segunda División: Eldense vs FC Andorra (14:30:00) - LaLiga TV Hypermotion
+https://b2zmawnpyww.fubo18.com/hypermotion1/mono.m3u8?token=847103b8650e1c2086ff80c5a07c07148621d819-5f-1797288578-1797270578
+#EXTINF:-1,LaLiga: Espanyol vs Celta de Vigo (15:00:00) - Dsports | OP2
+https://dglvz29s.fubo18.com/dsports_op2/mono.m3u8?token=0c5bf757fd2a9941c609d69cb52f8ebd31069cbe-d4-1797288582-1797270582
+#EXTINF:-1,LaLiga: Espanyol vs Celta de Vigo (15:00:00) - Dsports
+https://ym9yzq.fubo18.com/dsports/mono.m3u8?token=82f9b23e08936a41f230bbe94bad4537c3c2b82c-47-1797288583-1797270583
+#EXTINF:-1,LaLiga: Espanyol vs Celta de Vigo (15:00:00) - ESPN Deportes
+https://bmf0aw9u.fubo18.com/espndeportes/mono.m3u8?token=343e4e80d02860164cf830dc802edc2ea9b8eed9-83-1797288588-1797270588
+#EXTINF:-1,Primeira Liga: Benfica vs Sporting de Braga (15:15:00) - Dsports 2
+https://c2f2zq.fubo18.com/dsports2/mono.m3u8?token=8cfe059c9cacbfadf9c3e56b92f238eaa0b9797d-2a-1797288599-1797270599
+#EXTINF:-1,Primeira Liga: Benfica vs Sporting de Braga (15:15:00) - Dsports 2 | OP2
+https://bgvnzw5k.fubo18.com/dsports2_op2/mono.m3u8?token=5af9579553c191c269f37fedb7b4da253c60ecef-a6-1797288603-1797270603
+#EXTINF:-1,Primeira Liga: Benfica vs Sporting de Braga (15:15:00) - BeIN Sports Ñ
+https://dglvz29s.fubo18.com/beinsportes/mono.m3u8?token=ed0d2df8fef4ae0d86d83373a4b0b29ef03c3850-aa-1797288604-1797270604
+#EXTINF:-1,Premier League: Hull City vs Tottenham (15:00:00) - ESPN
+https://b2zmawnpyww.fubo18.com/espn/mono.m3u8?token=18212669f17c9ec595392a0f3ef59cc7deb81513-c5-1797288605-1797270605
+#EXTINF:-1,Primera División de Chile: Universidad Católica vs Everton de Viña del Mar (18:00:00) - TNT Sports Premiun CL
+https://bgvnzw5k.fubo18.com/tntsportschile/mono.m3u8?token=c895ff0e62d5daf189833bd9240b5d589930e6cf-d2-1797288609-1797270609
+#EXTINF:-1,Premier League: Hull City vs Tottenham (15:00:00) - Universo
+https://yxdlc29tzq.fubo18.com/universo/mono.m3u8?token=f29aea6325f54335e1ca43ccf5aebbf42e3aab00-78-1797288610-1797270610
+#EXTINF:-1,NBA: Orlando Magic vs Philadelphia 76ers (19:00:00) - ESPN2 MX
+https://am91cm5leq.fubo18.com/espn2mx/mono.m3u8?token=e8c6712d88dfd56aa851833bc989744820244feb-4b-1797288625-1797270625
+#EXTINF:-1,NFL: Jacksonville Jaguars vs Pittsburgh Steelers (20:15:00) - ESPN MX
+https://ewvz.fubo18.com/espnmx/mono.m3u8?token=9c0d5ec1cc70701d9673ea4bd29d4630afa8096f-a0-1797288641-1797270641
+#EXTINF:-1,NFL: Jacksonville Jaguars vs Pittsburgh Steelers (20:15:00) - ESPN4 MX
+https://c2f2zq.fubo18.com/espn4mx/mono.m3u8?token=5a14cbee360303584e04c83419b32fdf2878cd38-91-1797288646-1797270646
+#EXTINF:-1,NBA: Chicago Bulls vs Miami Heat (20:00:00) - NBA 06
+https://b2zmawnpyww.fubo18.com/nba06/mono.m3u8?token=a2ccabe793dd8d15d0b624305ebdd7425b9dca73-d8-1797288659-1797270659
+#EXTINF:-1,NFL: Jacksonville Jaguars vs Pittsburgh Steelers (20:15:00) - ESPN1 USA
+https://bmf0aw9u.fubo18.com/espn_usa/mono.m3u8?token=9b42f4880601eb93057f016eb9c28eb78a86b986-66-1797288663-1797270663
+#EXTINF:-1,NFL: Jacksonville Jaguars vs Pittsburgh Steelers (20:15:00) - ESPN2
+https://bgvnzw5k.fubo18.com/espn2/mono.m3u8?token=a4fcf1bef2c72ecad222152d72411fd102472d31-e6-1797288676-1797270676
+#EXTINF:-1,NBA: Los Angeles Lakers vs New Orleans Pelicans (22:00:00) - NBA 11
+https://yxdlc29tzq.fubo18.com/nba11/mono.m3u8?token=a59dca8b34c3d006f550f9f3a9247168758d70ad-73-1797288691-1797270691
