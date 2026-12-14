@@ -153,8 +153,6 @@ https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1,DD Sports HD
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1,Diema Sport
-https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1,Dong Nai TV 2
 https://freem3u.xyz/api/live/play.m3u8?vid=255
 #EXTINF:-1,DraftKings Network
@@ -169,6 +167,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
 #EXTINF:-1,Eurosport 1 Russia
 https://s7.iptv-24.net/1439/playlist.m3u8
+#EXTINF:-1,Eurosport 1 Turkiye
+https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 #EXTINF:-1,Eurosport 1 UK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 #EXTINF:-1,Eurosport 2
@@ -179,10 +179,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playli
 https://s7.iptv-24.net/1452/playlist.m3u8
 #EXTINF:-1,Eurosport 2 UK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
-#EXTINF:-1,Eurosport 3 Polska
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35
-#EXTINF:-1,Eurosport 4 Polska
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72
 #EXTINF:-1,Eurovision Sport
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 #EXTINF:-1,Fast&FunBox
@@ -279,6 +275,10 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_cha
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 #EXTINF:-1,ON Golf
 https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
+#EXTINF:-1,ON Sports HD
+http://antm.dynu.net:14285/rtp/232.84.1.208:9222
+#EXTINF:-1,ON Sports+
+http://antm.dynu.net:14285/rtp/232.84.1.220:9294
 #EXTINF:-1,One 2
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
 #EXTINF:-1,ORF Sport+
@@ -367,8 +367,6 @@ https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 https://livesptfm.com/SPTFM/Live/playlist.m3u8
 #EXTINF:-1,Sport1 (Germany)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
-#EXTINF:-1,Sportivnyy
-https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1,Sports First TV
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 #EXTINF:-1,SportsGrid
@@ -393,8 +391,6 @@ http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 #EXTINF:-1,Tivibu Spor
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
-#EXTINF:-1,TJK TV
-https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1,TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1,Trace Sport Stars
@@ -509,6 +505,8 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1,ESPN 4
 http://181.78.197.59:8000/play/a07n/index.m3u8
+#EXTINF:-1,ESPN 5 Latin America
+http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1,ESPN Latin America Colombia
 http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1,ESPNU HD
@@ -537,6 +535,8 @@ http://92.114.85.87:8003/play/a00b/index.m3u8
 http://194.213.121.1:4321/udp/228.0.0.229:1234
 #EXTINF:-1,FOX
 http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1,FOX Central
+http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1,FOX Central ElSalvador
 http://186.33.57.100:8000/play/a2po/index.m3u8
 #EXTINF:-1,FOX Central Guatemala
@@ -575,8 +575,6 @@ http://194.213.121.1:4321/udp/228.0.0.19:1234
 https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1,NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1,NHL AntenaPlay [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
 #EXTINF:-1,Oman Sports TV [Not 24/7]
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 #EXTINF:-1,Ovacion TV [Not 24/7]
