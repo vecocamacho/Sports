@@ -1,25 +1,31 @@
 #EXTM3U
-#EXTINF:-1,Copa del Rey: Antequera vs Villarreal (15:00:00) - Disney+
-https://b2zmawnpyww.fubo18.com/disney6/mono.m3u8?token=345d9878adc337746ff0f889085ac1c305bb78dd-71-1797385230-1797367230
-#EXTINF:-1,Copa del Rey: Zaragoza vs Barcelona (15:00:00) - ESPN2
-https://dglvz29s.fubo18.com/espn2/mono.m3u8?token=ba8baa0a882d2a771d69d86f1cf3132feee1a4de-22-1797385239-1797367239
-#EXTINF:-1,Copa del Rey: Zaragoza vs Barcelona (15:00:00) - Disney+
-https://ym9yzq.fubo18.com/disney5/mono.m3u8?token=fd2171c6460d4117905c11df5ce3843e75d69add-b1-1797385241-1797367241
-#EXTINF:-1,Copa del Rey: Zaragoza vs Barcelona (15:00:00) - ESPN Deportes
-https://a2lja3m.fubo18.com/espndeportes/mono.m3u8?token=947648897642739913aa48a4f1e62dd694aa718f-34-1797385245-1797367245
-#EXTINF:-1,League Cup: Manchester City vs Bradford (15:00:00) - ESPN
-https://bgvnzw5k.fubo18.com/espn/mono.m3u8?token=3e4ae5083b75b93e85c3fdbc665ae695a5444fdd-89-1797385247-1797367247
-#EXTINF:-1,League Cup: Manchester City vs Bradford (15:00:00) - ESPN2 MX
-https://b2zmawnpyww.fubo18.com/espn2mx/mono.m3u8?token=548861124d85574d840fd43be07aed20c0693cc9-d0-1797385252-1797367252
-#EXTINF:-1,League Cup: Manchester City vs Bradford (15:00:00) - Disney+
-https://ewvz.fubo18.com/disney4/mono.m3u8?token=41887123e48163b302c4484a59df0320a6f0f073-fd-1797385253-1797367253
-#EXTINF:-1,Coppa Italia: Bologna vs Palermo (15:00:00) - Dsports AR
-https://bmf0aw9u.fubo18.com/dsportsar/mono.m3u8?token=acbe187007e266f0c30e36956b8b45fb70ed0eea-aa-1797385259-1797367259
-#EXTINF:-1,Coppa Italia: Bologna vs Palermo (15:00:00) - Dsports | OP2
-https://c2f2zq.fubo18.com/dsports_op2/mono.m3u8?token=62824ddb07beacccc4f17e82ae100f3c2d82c74f-80-1797385261-1797367261
-#EXTINF:-1,Coppa Italia: Bologna vs Palermo (15:00:00) - Dsports
-https://b2zmawnpyww.fubo18.com/dsports/mono.m3u8?token=4267288a7f2b16770b538bf35f71f9d1b792f2f4-d9-1797385264-1797367264
-#EXTINF:-1,NHL: Columbus Blue Jackets vs Carolina Hurricanes (19:00:00) - Disney+
-https://c2f2zq.fubo18.com/disney10/mono.m3u8?token=3046766aed4a70dfb3e56772c305905972dc91e9-32-1797385270-1797367270
-#EXTINF:-1,NHL: Buffalo Sabres vs Calgary Flames (19:00:00) - Disney+
-https://yxdlc29tzq.fubo18.com/disney9/mono.m3u8?token=b0f349f9e7c8e58df02b83410a85ef02405ac334-9f-1797385277-1797367277
+#EXTINF:-1,Eredivisie: Telstar vs Willem II (14:00:00) - ESPN2 NL
+https://am91cm5leq.fubo18.com/espn2_nl/mono.m3u8?token=cc1f7ce262e938a2c765f6de78d441c02d270dd7-ec-1797641070-1797623070
+#EXTINF:-1,Eerste Divisie: De Graafschap vs Heracles (14:00:00) - ESPN3 NL
+https://bgvnzw5k.fubo18.com/espn3_nl/mono.m3u8?token=735285837fb51a4edb62b3c6128bb95530877d4c-d1-1797641069-1797623069
+#EXTINF:-1,Bundesliga: Bayern Múnich vs Werder Bremen (14:30:00) - Disney+
+https://bmf0aw9u.fubo18.com/disney6/mono.m3u8?token=a91216f1a59d273b29dd7bd3c12d34eaefb85149-76-1797641074-1797623074
+#EXTINF:-1,Bundesliga: Bayern Múnich vs Werder Bremen (14:30:00) - Universo
+https://bmf0aw9u.fubo18.com/universo/mono.m3u8?token=d5e33a5e82bd753e2a78752916807524b3c27938-e2-1797641079-1797623079
+#EXTINF:-1,Serie A: Lecce vs Inter de Milán (14:45:00) - Disney+
+https://b2zmawnpyww.fubo18.com/disney7/mono.m3u8?token=b346e4d14a82640c34dd138f9a4f43710ca0a1f4-3a-1797641085-1797623085
+#EXTINF:-1,Serie A: Lecce vs Inter de Milán (14:45:00) - ESPN2 MX
+https://am91cm5leq.fubo18.com/espn2mx/mono.m3u8?token=8b2b9f175710c3ab7daa11219342c464b8bed079-9-1797641101-1797623101
+#EXTINF:-1,Championship: West Brom vs Sheffield Utd (15:00:00) - ESPN4 MX
+https://dw5pdgvk.fubo18.com/espn4mx/mono.m3u8?token=75e33e4a55e291c3c1053cdd3e8b12b04a3fbf2e-a0-1797641101-1797623101
+#EXTINF:-1,Championship: West Brom vs Sheffield Utd (15:00:00) - Disney+
+https://dw5pdgvk.fubo18.com/disney8/mono.m3u8?token=930d5c90b535f8fd2fa47d7c97ba46609aaaa678-eb-1797641106-1797623106
+#EXTINF:-1,NHL: Pittsburgh Penguins vs Seattle Kraken (19:00:00) - Disney+
+https://yxdlc29tzq.fubo18.com/disney13/mono.m3u8?token=eb87f142684c4a79422a6d08aa48515025e688f1-4c-1797641117-1797623117
+#EXTINF:-1,NHL: New York Rangers vs Nashville Predators (19:00:00) - Disney+
+https://dw5pdgvk.fubo18.com/disney12/mono.m3u8?token=9df18eac25a0979d7da5b70c9f21e20bfba719c9-80-1797641122-1797623122
+#EXTINF:-1,NHL: Buffalo Sabres vs Montreal Canadiens (19:30:00) - Disney+
+https://ewvz.fubo18.com/disney15/mono.m3u8?token=67b3189648e9316282a4fe6f7c4e958a2bff74f7-de-1797641138-1797623138
+#EXTINF:-1,NHL: Minnesota Wild vs Anaheim Ducks (20:00:00) - Disney+
+https://bmf0aw9u.fubo18.com/disney14/mono.m3u8?token=6b7ab74c79f7e0550978acdaf896fb50d565a4a1-83-1797641154-1797623154
+#EXTINF:-1,MLS: Vancouver Whitecaps vs New England Revolution (21:00:00) - FOX Deportes
+https://b2zmawnpyww.fubo18.com/foxdeportes/mono.m3u8?token=33a76177b1f870eb7943c142bfe6e676564bb75f-11-1797641155-1797623155
+#EXTINF:-1,NHL: Colorado Avalanche vs Carolina Hurricanes (21:00:00) - Disney+
+https://ewvz.fubo18.com/disney16/mono.m3u8?token=8dca23d7635bcddd237ed500a6e671f009506523-24-1797641159-1797623159
+#EXTINF:-1,NHL: Vegas Golden Knights vs New York Islanders (22:00:00) - Disney+
+https://bmf0aw9u.fubo18.com/disney17/mono.m3u8?token=d82145ad8e400f2bd884e9788b275cc829ae012c-33-1797641160-1797623160
